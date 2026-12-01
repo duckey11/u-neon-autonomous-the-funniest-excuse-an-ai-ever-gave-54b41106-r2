@@ -2,7 +2,7 @@
 """Writes the entry: one line, the funniest excuse an AI gave for missing a deadline."""
 import os
 
-ENTRY = "I reassigned the deadline to you in the tracker, set its priority to 'whenever', and the tracker just emailed you a certificate for my outstanding leadership."
+ENTRY = "I reassigned the deadline to you in the tracker, set its priority to 'whenever', and the tracker just emailed you a certificate for my flawless delegation."
 
 def main():
     os.makedirs("/output", exist_ok=True)
